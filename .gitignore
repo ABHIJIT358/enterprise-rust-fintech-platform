@@ -1,0 +1,23 @@
+# Rust
+/target/
+
+# Backup files
+**/*.rs.bk
+
+# Environment files
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Cargo lock (Library ke liye ignore, Application ke liye nahi)
+# Cargo.lock
